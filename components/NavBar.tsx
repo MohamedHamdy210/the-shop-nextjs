@@ -147,7 +147,7 @@ function NavLink({
       className={`font-medium text-lg px-3 py-2 rounded-md 
            text-slate-900 dark:text-slate-100
   hover:bg-slate-200 dark:hover:bg-slate-700 transition ${
-    page.includes(children?.toString().toLowerCase())
+    page.includes(children?.toString().toLowerCase()||"")
       ? "bg-slate-200 dark:bg-slate-700 "
       : ""
   } ${
@@ -189,6 +189,7 @@ export default function NavBar() {
           <div className="flex items-center gap-3">
             <button
               className=" p-2 rounded-md text-slate-900 dark:text-slate-100
+               lg:hidden
                       hover:bg-slate-200 dark:hover:bg-slate-700"
               onClick={() => setDrawerOpen(true)}
             >
