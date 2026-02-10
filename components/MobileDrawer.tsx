@@ -70,7 +70,7 @@ export default function MobileDrawer({
               <Link
                 key={c.path}
                 onClick={onClose}
-                href={`/category/${c.path}`}
+                href={`/categories/${c.path}`}
                 className="block py-2 pl-2 rounded text-slate-900 dark:text-slate-100
   hover:bg-slate-200 dark:hover:bg-slate-700"
               >
